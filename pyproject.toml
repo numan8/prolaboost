@@ -1,0 +1,54 @@
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prolaboost"
+version = "0.1.0"
+
+description = "Hybrid time-series forecasting with Prophet, Lasso feature selection, and Gradient Boosting residual learning."
+
+readme = "README.md"
+
+requires-python = ">=3.9"
+
+authors = [
+    {name = "Numan Yaqoob"}
+]
+
+license = {file = "LICENSE"}
+
+keywords = [
+    "forecasting",
+    "time-series",
+    "prophet",
+    "lasso",
+    "gradient-boosting",
+    "machine-learning",
+    "hybrid-forecasting"
+]
+
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "prophet",
+    "scikit-learn"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["prolaboost*"]
+namespaces = false
